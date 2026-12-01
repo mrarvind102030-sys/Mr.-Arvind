@@ -1,0 +1,8 @@
+{
+  "name": "Remix LedgerSnap",
+  "description": "Fast US receipt and expense scanner AI for freelancers and small businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
