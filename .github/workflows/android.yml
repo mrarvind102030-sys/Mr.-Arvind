@@ -26,7 +26,7 @@ jobs:
           java-version: '21'
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Build web app
         run: npm run build
@@ -47,6 +47,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ledgersnap-debug-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
-
-
+          path: android/app/build/outputs/apk/debug
